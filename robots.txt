@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nanopicollar.github.io/tbh-taskbar-hero-tracker/sitemap.xml
